@@ -1,3 +1,4 @@
+
 html {
     scroll-behavior: smooth;
 }
@@ -147,7 +148,17 @@ body {
 
 .hero-title h1 { animation: fadeUp 0.8s ease-out; }
 .tagline       { animation: fadeUp 0.8s ease-out 0.3s both; }
-.profile-photo { animation: fadeUp 0.8s ease-out 0.5s both; }
+
+.reveal-ready .reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: 0.8s ease-out;
+}
+
+.reveal-ready .reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
 
 #hero,
 #about {
